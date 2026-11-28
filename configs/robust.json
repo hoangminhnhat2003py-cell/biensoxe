@@ -1,0 +1,23 @@
+{
+  "profile": "legacy",
+  "selection_split": "dev",
+  "per_tier": 15,
+  "votes_per_tier": 8,
+  "seed": 42,
+  "objective": "mean exact across tiers and conditions",
+  "hybrid_candidate": 1,
+  "scores": {
+    "compact": 0.6916666666666667,
+    "hybrid": 0.725,
+    "legacy": 0.725
+  },
+  "car_profile": "car_raw_consensus",
+  "car_selection_split": "dev",
+  "car_vote_scores": {
+    "car_balanced": 0.814922723475355,
+    "car_raw_consensus": 0.8163847117794486,
+    "legacy": 0.8076858813700918
+  },
+  "car_vote_objective": "mean exact by plate text and condition",
+  "car_dev_images": 84
+}

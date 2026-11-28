@@ -1,0 +1,8 @@
+{
+  "accuracy": 0.9646569646569647,
+  "train_samples": 54711,
+  "validation_samples": 12987,
+  "grouping": "plate_text_before_augmentation_split",
+  "overlap": 0,
+  "robust": true
+}

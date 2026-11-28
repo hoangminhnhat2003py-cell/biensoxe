@@ -1,0 +1,35 @@
+{
+  "proposed": {
+    "close_k": 0.2,
+    "close_blur": 0.0,
+    "r_thresh": -1.0
+  },
+  "proposed_v1": {
+    "close_k": 0.15,
+    "close_blur": 0.16666666666666666,
+    "r_thresh": -1.0
+  },
+  "ablation_gauss": {
+    "gauss_sigma": 0.08,
+    "r_thresh": 0.8
+  },
+  "ref_sauvola": {
+    "sauvola_w": 0.25,
+    "sauvola_k": 0.2
+  },
+  "ref_clahe": {
+    "clahe_clip": 2.0,
+    "clahe_tiles": 4
+  },
+  "closing_sauvola": {
+    "method": "closing_sauvola",
+    "close_k": 0.2,
+    "close_blur": 0.0,
+    "gauss_sigma": 0.08,
+    "r_thresh": -1.0,
+    "sauvola_w": 0.25,
+    "sauvola_k": 0.2,
+    "clahe_clip": 2.0,
+    "clahe_tiles": 4
+  }
+}

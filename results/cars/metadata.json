@@ -1,0 +1,69 @@
+{
+  "split": "test by plate text",
+  "n_images": 49,
+  "n_plate_groups": 15,
+  "model_sha256": "97e5e8070156214df57c013f7cf88b26ed6fc734ced74f55a32d3de38ecf1dd8",
+  "params": {
+    "proposed": {
+      "close_k": 0.2,
+      "close_blur": 0.0,
+      "r_thresh": -1.0
+    },
+    "proposed_v1": {
+      "close_k": 0.15,
+      "close_blur": 0.16666666666666666,
+      "r_thresh": -1.0
+    },
+    "ablation_gauss": {
+      "gauss_sigma": 0.08,
+      "r_thresh": 0.8
+    },
+    "ref_sauvola": {
+      "sauvola_w": 0.25,
+      "sauvola_k": 0.2
+    },
+    "ref_clahe": {
+      "clahe_clip": 2.0,
+      "clahe_tiles": 4
+    },
+    "closing_sauvola": {
+      "method": "closing_sauvola",
+      "close_k": 0.2,
+      "close_blur": 0.0,
+      "gauss_sigma": 0.08,
+      "r_thresh": -1.0,
+      "sauvola_w": 0.25,
+      "sauvola_k": 0.2,
+      "clahe_clip": 2.0,
+      "clahe_tiles": 4
+    }
+  },
+  "layout_counts": {
+    "single_line": 48,
+    "two_line": 1
+  },
+  "caveat": "Mostly one-line car crops. Dark/blur are synthetic. Not an accuracy estimate for all two-line car plates.",
+  "robust_config": {
+    "profile": "legacy",
+    "selection_split": "dev",
+    "per_tier": 15,
+    "votes_per_tier": 8,
+    "seed": 42,
+    "objective": "mean exact across tiers and conditions",
+    "hybrid_candidate": 1,
+    "scores": {
+      "compact": 0.6916666666666667,
+      "hybrid": 0.725,
+      "legacy": 0.725
+    },
+    "car_profile": "car_raw_consensus",
+    "car_selection_split": "dev",
+    "car_vote_scores": {
+      "car_balanced": 0.814922723475355,
+      "car_raw_consensus": 0.8163847117794486,
+      "legacy": 0.8076858813700918
+    },
+    "car_vote_objective": "mean exact by plate text and condition",
+    "car_dev_images": 84
+  }
+}

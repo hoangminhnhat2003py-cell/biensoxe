@@ -1,0 +1,8 @@
+{
+  "n_images": 5,
+  "uncached_median_seconds": 2.901614399999744,
+  "cached_median_seconds": 2.2335755999993125,
+  "speedup": 1.2990894062420082,
+  "predictions_identical": true,
+  "note": "Concurrent E5/training load; indicative CPU timing only."
+}

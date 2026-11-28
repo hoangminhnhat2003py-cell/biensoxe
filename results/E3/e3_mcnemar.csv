@@ -1,0 +1,4 @@
+tang,de_xuat_dung_baseline_sai,baseline_dung_de_xuat_sai,p_McNemar
+Nhẹ (U<1.15),56,20,4.3689322062244415e-05
+Trung bình (1.15≤U<1.40),96,16,4.377733803134596e-15
+Nặng (U≥1.40),45,1,1.3358203432289883e-12

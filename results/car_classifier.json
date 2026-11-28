@@ -1,0 +1,16 @@
+{
+  "split_counts": {
+    "dev": 84,
+    "test": 49,
+    "train": 357
+  },
+  "train_characters": 14274,
+  "extra_motorcycle_dev_characters": 2878,
+  "dev_characters": 673,
+  "dev_character_accuracy": 0.9970282317979198,
+  "group_split": "SHA256 of plate text, seed car2026; original motorcycle test excluded from train",
+  "layout_counts": {
+    "single_line": 488,
+    "two_line": 2
+  }
+}

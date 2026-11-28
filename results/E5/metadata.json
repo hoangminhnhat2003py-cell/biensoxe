@@ -1,0 +1,28 @@
+{
+  "arguments": {
+    "per_tier": 20,
+    "repeats": 2,
+    "workers": 4
+  },
+  "config": {
+    "params.json": "{\n  \"proposed\": {\n    \"close_k\": 0.2,\n    \"close_blur\": 0.0,\n    \"r_thresh\": -1.0\n  },\n  \"proposed_v1\": {\n    \"close_k\": 0.15,\n    \"close_blur\": 0.16666666666666666,\n    \"r_thresh\": -1.0\n  },\n  \"ablation_gauss\": {\n    \"gauss_sigma\": 0.08,\n    \"r_thresh\": 0.8\n  },\n  \"ref_sauvola\": {\n    \"sauvola_w\": 0.25,\n    \"sauvola_k\": 0.2\n  },\n  \"ref_clahe\": {\n    \"clahe_clip\": 2.0,\n    \"clahe_tiles\": 4\n  },\n  \"closing_sauvola\": {\n    \"method\": \"closing_sauvola\",\n    \"close_k\": 0.2,\n    \"close_blur\": 0.0,\n    \"gauss_sigma\": 0.08,\n    \"r_thresh\": -1.0,\n    \"sauvola_w\": 0.25,\n    \"sauvola_k\": 0.2,\n    \"clahe_clip\": 2.0,\n    \"clahe_tiles\": 4\n  }\n}",
+    "robust.json": "{\n  \"profile\": \"legacy\",\n  \"selection_split\": \"dev\",\n  \"per_tier\": 15,\n  \"votes_per_tier\": 8,\n  \"seed\": 42,\n  \"objective\": \"mean exact across tiers and conditions\",\n  \"hybrid_candidate\": 1,\n  \"scores\": {\n    \"compact\": 0.6916666666666667,\n    \"hybrid\": 0.725,\n    \"legacy\": 0.725\n  }\n}"
+  },
+  "n_plates": 60,
+  "conditions": [
+    "clean",
+    "dark_030",
+    "dark_015",
+    "dark_008",
+    "gauss_15",
+    "gauss_25",
+    "gauss_35",
+    "motion_09",
+    "motion_15",
+    "dark_blur"
+  ],
+  "note": "Synthetic dark/blur on real crops; test previously inspected, not a fresh blind test.",
+  "timing": "Robust methods share full candidate pool; concurrent workers; not deployment latency.",
+  "char_svm.pkl_sha256": "27f7a45cfedcdc833ac29d29a8d936c6380376c9edeff714e0609180f1c8e835",
+  "char_svm_robust.pkl_sha256": "7817fda46b1a70d91b8dd871c531e26c61d994c885f9c7f4e8769fe296411d4a"
+}

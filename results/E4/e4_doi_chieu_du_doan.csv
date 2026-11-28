@@ -1,0 +1,10 @@
+kich_ban,phuong_phap,gay_quan_sat_trung_vi,ty_le_khong_gay_hoac_khong_phuc_hoi,gay_du_doan_trung_vi,spearman_du_doan_vs_quan_sat
+A_bong_do,baseline_otsu,0.6,0.0,0.37082894274675093,0.3265577660541595
+A_bong_do,proposed_v1,0.18,0.0,0.04346149690592581,0.34255255686117975
+A_bong_do,proposed,0.05,0.0,0.04346149690592581,0.38221318118909575
+B_loa_sang,baseline_otsu,2.0,0.0,2.605230387385738,0.7881596754705094
+B_loa_sang,proposed_v1,2.0,0.0,1.9245611116991514,0.7520535655930565
+B_loa_sang,proposed,2.0,0.0,1.9245611116991514,0.7612409240372009
+C_dai_bong,baseline_otsu,,1.0,,
+C_dai_bong,proposed_v1,,1.0,25.0,
+C_dai_bong,proposed,36.0,0.016666666666666666,33.0,
